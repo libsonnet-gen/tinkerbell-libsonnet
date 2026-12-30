@@ -1,0 +1,10 @@
+{
+  "description": "tinkerbell jsonnet library",
+  "groups": "tinkerbell.org",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/tinkerbell/tinkerbell",
+    "crdPath": "crd/bases",
+    "versionLimit": 4
+  }
+}
